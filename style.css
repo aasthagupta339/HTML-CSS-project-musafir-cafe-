@@ -1,70 +1,615 @@
-/* ===== PHONE KE LIYE ===== */
+body {
+  margin: 0;
+  padding: 0;
+  border: border-box;
+}
+   
 @media (max-width: 768px) {
     * { box-sizing: border-box; }
   body { overflow-x: hidden; }
   img { max-width: 100%; }
 
-  .heading { height: auto; padding: 8px; gap: 10px; }
-  .blog { font-size: 11px; margin: 0; }
-  .icon { font-size: 18px; }
 
-  .menu { flex-direction: column; gap: 12px; padding: 12px; }
-  .img { width: 100px; }
-  .ancher-tag { gap: 18px; flex-wrap: wrap; }
-  .menu a { font-size: 18px; }
-  .header-btns { margin-left: 0; }
-  .btn, .btnn { padding: 10px 18px; font-size: 14px; }
+.heading {
+  height: 40px;
+  width: 100%;
+  background-color: #84280a8a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
-  .mainpage { min-height: 60vh; }
-  .heading-first { font-size: 32px; padding: 0 10px; }
-  .pra-first { font-size: 17px; padding: 0 15px; line-height: 1.6; }
-  .pra-first br, .p-para br { display: none; }
+.blog {
+  font-size: 16px;
+  text-transform: uppercase;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin: 10%;
+  flex: 1;
+  text-align: center;
+  color: rgb(10, 7, 3);
+}
 
-  .photo-div { flex-direction: column; gap: 15px; }
-  .first-photo, .sec-photo, .third-photo, .forth-photo {
-    width: 90%; max-width: 320px; height: 260px;
-  }
+.icon {
+  font-size: 30px;
+}
 
-  .heading-sec { font-size: 26px; padding: 0 10px; }
-  .aside { width: auto; height: auto; margin: 0 10px; padding-bottom: 20px; }
-  .aside-div { flex-direction: column; align-items: center; }
-  .asi-first-div, .asi-sec-div, .asi-third-div, .asi-forth-div {
-    width: 90%; height: auto; padding: 0 10px 15px;
-  }
-  .aside-para { font-size: 22px; }
+.menu {
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #f5e8d8;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
 
-  .footer-div {
-    width: auto; height: auto; flex-direction: column;
-    align-items: center; text-align: center; padding: 20px 10px;
-  }
-  .footer-logo { width: 200px; }
-  .pre-first { font-size: 16px; margin-top: 10px; white-space: pre-wrap; }
-  .footer-ancher { margin: 10px 0; }
-  .heading-three { font-size: 26px; }
+.nav {
+  width: 100%;
+  height: 100px;
+  background-color: #f5e8d8;
+  display: flex;
+}
 
-  .menu-bac-img { width: 100%; height: 250px; background-size: cover; background-position: center; }
-  .text-menu { font-size: 48px; margin-left: 20px; }
-  .menu-main h1, main > h1 { font-size: 38px !important; }
+.menu a {
+  position: relative;
+  text-decoration: none;
+  color: #3b2a20;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  padding: 2px 0;
+}
 
-  .coffee, .Drinks, .Snacks {
-    width: auto; height: auto; flex-direction: column;
-    align-items: center; padding-bottom: 20px; margin: 15px 10px;
-  }
-  .coffee-first, .coffee-sec, .coffee-third, .coffee-forth,
-  .Drinks-first, .Drinks-sec, .Drinks-third, .Drinks-forth,
-  .snacks-first, .snacks-sec, .snacks-third, .snacks-forth {
-    width: 90%; height: 220px;
-  }
-  .coffee h1, .Drinks h1, .Snacks h1 {
-    font-size: 34px !important; margin-top: 160px !important; margin-left: 10px;
-  }
+.img {
+  width: 140px;
+}
 
-  .story, .about-div { width: auto; height: auto; padding: 20px 15px 30px; }
-  .story h1 { font-size: 32px !important; }
-  .story p { font-size: 17px !important; line-height: 1.7; }
-  .story br { display: none; }
-  .about-div h1 { font-size: 24px !important; }
-  .about-div p {
-    font-size: 20px !important; margin: 30px 0 0 0 !important; line-height: 1.6;
-  }
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background-color: #d7a15e;
+  transition: width 0.3s ease;
+
+}
+
+.ancher-tag {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  align-items: center;
+
+}
+
+.menu a:hover {
+  color: #947255;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+.mainpage {
+  background-image: url('cafe.enc');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.btn {
+  display: flex;
+  background-color: #3b2a20;
+  color: #f5e8d8;
+  border: none;
+  padding: 14px 35px;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #b07d4f;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(11, 10, 10, 0.2);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btnn {
+  background-color: #3b2a20;
+  color: #f5e8d8;
+  border: none;
+  padding: 14px 35px;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+}
+
+.btnn:hover {
+  background-color: #b07d4f;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(11, 10, 10, 0.2);
+}
+
+.btnn:active {
+  transform: translateY(0);
+}
+
+.header-btns {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-left: auto;
+}
+
+.heading-first {
+  font-size: 50px;
+  text-transform: uppercase;
+  font-weight: 400;
+
+  font-family: "Times New Roman", Times, serif;
+
+  text-align: center;
+  color: #3b2a20;
+}
+
+.pra-first {
+  font-size: 25px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: 200;
+  text-align: center;
+  color: #924502;
+}
+
+.photo-div {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+}
+
+.first-photo {
+  width: 300px;
+  height: 300px;
+  border: 2px solid rgb(236, 189, 128);
+  border-radius: 5px;
+  background-image: url('coffee-brain.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+.sec-photo {
+  width: 300px;
+  height: 300px;
+  border: 2px solid rgb(236, 189, 128);
+  border-radius: 5px;
+  background-image: url('juice.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.third-photo {
+  width: 300px;
+  height: 300px;
+  border: 2px solid rgb(236, 189, 128);
+  border-radius: 5px;
+  background-image: url('cake.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.forth-photo {
+  width: 300px;
+  height: 300px;
+  border: 2px solid rgb(236, 189, 128);
+  border-radius: 5px;
+  background-image: url('chaye.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.heading-sec {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #612f03;
+  font-size: 40px;
+  text-align: center;
+
+}
+
+.aside {
+  width: 1250px;
+  height: 300px;
+  border-radius: 5px;
+  border: 2px solid black;
+  margin-left: 2px;
+  background-color: #f5f5f4;
+}
+
+.aside-div {
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.asi-first-div {
+  border: 2px solid saddlebrown;
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+
+}
+
+.asi-sec-div {
+  border: 2px solid saddlebrown;
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.asi-third-div {
+  border: 2px solid saddlebrown;
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.asi-forth-div {
+  border: 2px solid saddlebrown;
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.aside-para {
+  font-size: 30px;
+  color: #3b2a20;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+  text-decoration: underline #3b2a20;
+}
+
+.p-para {
+  font-size: 16px;
+  color: #633003;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-left: 10px;
+}
+
+.footer-div {
+  width: 1257px;
+  height: 300px;
+  border: 3px solid rgb(92, 71, 71);
+  margin-top: 15px;
+  background-color: #411f01;
+  display: flex;
+  border-radius: 2px;
+
+}
+
+.pre-first {
+  font-size: 20px;
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  margin-top: 70px;
+  color: #f5f5f4;
+}
+
+.heading-three {
+  font-size: 35px;
+  color: aliceblue;
+}
+
+.footer-ancher {
+  text-decoration: none;
+  color: #f5f5f4;
+  font-size: 20px;
+  margin-left: 100px;
+  margin-top: 30px;
+}
+
+.footer-a {
+  text-decoration: none;
+  color: #f5f5f4;
+}
+
+.menu-bac-img {
+  width: 1264px;
+  height: 400px;
+  background-image: url('menu-bac.jpg');
+}
+
+.text-menu {
+  font-size: 100px;
+  font-weight: 700;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: start;
+  color: rgba(235, 5, 5, 0.671);
+  margin-top: 0;
+  margin-left: 70px;
+}
+
+.coffee {
+  width: 1250px;
+  height: 300px;
+  border: 3px solid rgb(92, 71, 71);
+  margin-top: 15px;
+
+  display: flex;
+  border-radius: 2px;
+  justify-content: space-evenly;
+  overflow: hidden;
+
+}
+
+.coffee-first {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('Espresso.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+
+}
+.coffee-first:hover{
+  transform: scale(1.1);
+}
+
+.coffee-sec {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('Cappuccino.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3;
+}
+.coffee-sec:hover{
+  transform: scale(1.1);
+}
+
+.coffee-third {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('litte.avif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+}
+.coffee-third:hover{
+  transform: scale(1.1);
+}
+
+.coffee-forth {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('cold-coffee.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+}
+.coffee-forth:hover{
+  transform: scale(1.1);
+}
+
+/* drinks menu*/
+.Drinks {
+  width: 1250px;
+  height: 300px;
+  border: 2px solid rgb(132, 77, 5);
+  display: flex;
+  justify-content: space-evenly;
+  overflow: hidden;
+}
+
+.Drinks-first {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('juice.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+
+}
+.Drinks-first:hover{
+  transform: scale(1.1);
+}
+
+.Drinks-sec {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('lemon-menu.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+}
+.Drinks-sec:hover{
+  transform: scale(1.1);
+}
+.Drinks-third {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('cold-drink.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+}
+.Drinks-third:hover{
+  transform: scale(1.1);
+}
+
+.Drinks-forth {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('choco-sheke.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+}
+.Drinks-forth:hover{
+  transform: scale(1.1);
+}
+
+/*snacks*/
+
+.Snacks {
+  width: 1250px;
+  height: 300px;
+  border: 2px solid rgb(132, 77, 5);
+  display: flex;
+  justify-content: space-evenly;
+  overflow: hidden;
+}
+
+.snacks-first {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('noddle-img.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+}
+.snacks-first:hover{
+  transform: scale(1.1);
+}
+
+.snacks-sec {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('sandwich-img.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+}
+.snacks-sec:hover{
+  transform: scale(1.1);
+}
+
+.snacks-third {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('burger-img.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+}
+.snacks-third:hover{
+  transform: scale(1.1);
+}
+
+.snacks-forth {
+  border: 2px solid rgb(84, 38, 5);
+  width: 400px;
+  height: 250px;
+  margin-top: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  background-image: url('pizza-img.avif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: 0.3s;
+}
+.snacks-forth:hover{
+  transform: scale(1.1);
+}
+
+.story {
+  width: 1260px;
+  height: 900px;
+  border-radius: 2px;
+  border: 2px solid #3b2a20;
+  background-color: #150000;
+
+}
+
+.about-div {
+  width: 1263px;
+  height: 400px;
+  border-radius: 3px;
+  border: #411f01;
+  background-color: #612f03;
+}
 }

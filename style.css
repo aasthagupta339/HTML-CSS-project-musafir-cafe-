@@ -3,12 +3,6 @@ body {
   padding: 0;
   border: border-box;
 }
-   
-@media (max-width: 768px) {
-    * { box-sizing: border-box; }
-  body { overflow-x: hidden; }
-  img { max-width: 100%; }
-
 
 .heading {
   height: 40px;
@@ -611,5 +605,4 @@ body {
   border-radius: 3px;
   border: #411f01;
   background-color: #612f03;
-}
 }
